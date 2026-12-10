@@ -1,0 +1,62 @@
+canaries_name,soc6,note
+Automotive Master Mechanics,49-3023,O*NET 2010 sub-title of Automotive Service Technicians and Mechanics
+Plumbers,47-2152,"Plumbers, Pipefitters, and Steamfitters"
+Pipe Fitters and Steamfitters,47-2152,"Plumbers, Pipefitters, and Steamfitters"
+Fitness Trainers and Aerobics Instructors,39-9031,SOC 2018 retitled Exercise Trainers and Group Fitness Instructors
+Excavating and Loading Machine and Dragline Operators,53-7032,SOC 2018 adds Surface Mining to the title
+"Personal Care and Service Workers, All Other",39-9099,same SOC code
+"Material Moving Workers, All Other",53-7199,same SOC code
+"Stock Clerks- Stockroom, Warehouse, or Storage Yard",53-7065,SOC 2010 43-5081 became Stockers and Order Fillers
+Stock Clerks and Order Fillers,53-7065,SOC 2010 43-5081 became Stockers and Order Fillers
+"Order Fillers, Wholesale and Retail Sales",53-7065,SOC 2010 43-5081 became Stockers and Order Fillers
+"Welders, Cutters, and Welder Fitters",51-4121,"Welders, Cutters, Solderers, and Brazers"
+Emergency Medical Technicians and Paramedics,,ambiguous: SOC 2018 splits into 29-2042 and 29-2043
+Construction Carpenters,47-2031,Carpenters
+"Counter Attendants, Cafeteria, Food Concession, and Coffee Shop",35-3022,same SOC code
+"Plant and System Operators, All Other",51-8099,same SOC code
+Parking Lot Attendants,53-6021,Parking Attendants
+"Plating and Coating Machine Setters, Operators, and Tenders, Metal and Plastic",51-4193,SOC 2018 Plating Machine Setters
+Gaming Dealers,39-3011,same SOC code
+Taxi Drivers and Chauffeurs,,ambiguous: SOC 2018 splits into 53-3053 and 53-3054
+"Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic",51-9162,SOC 2018 Computer Numerically Controlled Tool Programmers
+Manufacturing Production Technicians,17-3029,O*NET 2010 sub-title under Engineering Technicians All Other
+"Industrial and Refractory Machinery Mechanics (incl. Industrial Machinery Mechanics; Maintenance Workers, Machinery; Millwrights; Refractory Materials Repairers, Except Brickmasons)",,ambiguous: four codes 49-9041 49-9043 49-9044 49-9045
+Teacher Assistants,,ambiguous: SOC 2018 splits 25-9041 into 25-9042 25-9043 25-9044 25-9049
+Police Patrol Officers,33-3051,Police and Sheriff's Patrol Officers
+"Engineering Technicians, Except Drafters, All Other",17-3029,Engineering Technologists and Technicians All Other
+"Production Workers, All Other",51-9199,same SOC code
+"Computer-Controlled Machine Tool Operators, Metal and Plastic",51-9161,SOC 2018 Computer Numerically Controlled Tool Operators
+"Educational, Guidance, School, and Vocational Counselors",21-1012,"Educational, Guidance, and Career Counselors and Advisors"
+First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,,ambiguous: SOC 2018 splits into 53-1042 53-1043 53-1044 53-1049
+Radiologic Technologists,29-2034,Radiologic Technologists and Technicians
+"Athletes, Coaches, Umpires, and Related Workers (incl. Athletes and Sports Competitors; Coaches and Scouts; Umpires, Referees, and Other Sports Officials)",,ambiguous: three codes 27-2021 27-2022 27-2023
+Nonfarm Animal Caretakers,39-2021,Animal Caretakers
+"Bailiffs, Correctional Officers, and Jailers (incl. Bailiffs; Correctional Officers and Jailers)",,ambiguous: two codes 33-3011 33-3012
+Mechanical Engineering Technicians,17-3027,Mechanical Engineering Technologists and Technicians
+Light Truck or Delivery Services Drivers,53-3033,Light Truck Drivers
+"Financial Managers, Branch or Department",11-3031,O*NET 2010 sub-title of Financial Managers
+"Shipping, Receiving, and Traffic Clerks",43-5071,"Shipping, Receiving, and Inventory Clerks"
+Storage and Distribution Managers,11-3071,"Transportation, Storage, and Distribution Managers"
+Logistics Managers,11-3071,O*NET 2010 sub-title under 11-3071
+Transportation Managers,11-3071,O*NET 2010 sub-title under 11-3071
+Financial Analysts,13-2051,Financial and Investment Analysts
+Family and General Practitioners,29-1215,Family Medicine Physicians
+Producers,27-2012,Producers and Directors
+"Physicians and Surgeons, All Other",,ambiguous: SOC 2018 spreads it over several physician codes
+Electronics Engineering Technicians,17-3023,Electrical and Electronic Engineering Technologists and Technicians
+"Special Education Teachers, All Other",25-2059,same SOC code
+"Education Administrators, Elementary and Secondary School",11-9032,"Education Administrators, Kindergarten through Secondary"
+"Managers, All Other",11-9199,same SOC code
+Accountants,13-2011,Accountants and Auditors
+"Software Developers, Systems Software",15-1252,SOC 2018 Software Developers
+"Miscellaneous Life, Physical, and Social Science Technicians (incl. Agricultural Technicians; Biological Technicians; Chemical Technicians; Environmental Science and Protection Technicians, Including Health; and others)",,ambiguous: several codes
+"Engineers, All Other",17-2199,same SOC code
+"Business Operations Specialists, All Other",13-1199,same SOC code
+"Billing, Cost, and Rate Clerks",43-3021,Billing and Posting Clerks
+Medical Records and Health Information Technicians,29-2072,SOC 2018 Medical Records Specialists (health information technologists moved to 29-9021)
+"Insurance Adjusters, Examiners, and Investigators",13-1031,"Claims Adjusters, Examiners, and Investigators"
+"Dispatchers (incl. Dispatchers, Except Police, Fire, and Ambulance; Public Safety Telecommunicators)",,ambiguous: two codes 43-5031 43-5032
+Legal Secretaries,43-6012,Legal Secretaries and Administrative Assistants
+Insurance Claims Clerks,43-9041,Insurance Claims and Policy Processing Clerks
+Medical Secretaries,43-6013,Medical Secretaries and Administrative Assistants
+"Grounds Maintenance Workers (incl. Landscaping and Groundskeeping Workers; Pesticide Handlers, Sprayers, and Applicators, Vegetation; Tree Trimmers and Pruners)",,ambiguous: three codes 37-3011 37-3012 37-3013

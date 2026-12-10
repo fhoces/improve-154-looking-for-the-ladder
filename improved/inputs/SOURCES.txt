@@ -1,0 +1,11 @@
+Public inputs (not in this repository; get them from the sources below).
+
+GPTs-are-GPTs-main.zip and occ_level.csv
+  Eloundou, Manning, Mishkin and Rock (2024), "GPTs are GPTs", public package https://github.com/openai/GPTs-are-GPTs
+  (the task file data/full_labelset.tsv and the occupation file data/occ_level.csv)
+  sha256 of the zip used: 34467c2778116a85013beffa6ca74fbbda35f900653a37a1324f14055ff61424
+  sha256 of occ_level.csv used: 40c74f53de40aec91c0017d80690cbba915f83a8bb414bcf2f884692f1749acb
+
+national_M2022_dl.xlsx (only for the switch CUT=emp and FRAME=oes)
+  U.S. Bureau of Labor Statistics, OEWS May 2022, national (oesm22nat.zip at https://www.bls.gov/oes/tables.htm)
+  sha256 of the copy used: 19aadce804696b04d3df63215b89e112a9956c7ea3da7d5e23bd4ab1ad8d6a99

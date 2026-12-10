@@ -1,0 +1,11 @@
+improved/out/
+improved/test/tmp_run/
+improved/test/RESULT.txt
+improved/inputs/*.zip
+improved/inputs/*.csv
+improved/inputs/*.xlsx
+__pycache__/
+data/
+*.parquet
+*.pdf
+*.png
