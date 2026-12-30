@@ -5,8 +5,8 @@
 | Study | Looking for the Ladder: Is AI Impacting Entry-Level Jobs? |
 | Authors | Zanna Iscenko and Fabien Curto Millet, Economic Innovation Group (American Worker Project) |
 | Version used | January 14, 2026 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code exists, but the postings are commercial, so it cannot be run to the essay's result; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code exists, but the postings are commercial, so it cannot be run to the essay's result; mark "our code" |
 | Date | 9 December 2026 |
 | Done by | Claude Opus 5.5, as the agent that wrote the code and as a second agent that advised it and checked the work, under the census project's improvement protocol |
 | Cost | 4.03 dollars at list prices (writing the code and its test 2.70; search for materials, advice and checks 1.33). Writing the improvement plan cost 3.57 more |
@@ -15,7 +15,7 @@
 The authors published no code, and their job postings are commercial. This repository adds Python code, written from
 the essay, for the chain to its main output: Chart 1, monthly job postings by AI exposure quintile, indexed to April
 2022. The exposure quintiles run on the real public files of Eloundou et al. (2024). The postings step ran only on
-made-up data. The score rises from 3 to 4 of 7.
+made-up data. The score rises from 2 to 3 of 6.
 
 ## 2. What the authors published
 The essay, with no code or data. Details in `original/README.md`.
